@@ -111,7 +111,7 @@ View the live dashboard on Tableau Public:
 Example:
 
 ```
-https://public.tableau.com/views/your-dashboard-link
+(https://public.tableau.com/app/profile/suvankar.payra/viz/GlobalSuperstoreSalesAnalysis_17736807996650/Dashboard1)
 ```
 
 ---
