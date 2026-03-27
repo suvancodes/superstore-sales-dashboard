@@ -106,13 +106,9 @@ Users can filter the dashboard to explore specific business segments.
 
 View the live dashboard on Tableau Public:
 
-**(Add your Tableau Public link here)**
+**(https://public.tableau.com/app/profile/suvankar.payra/viz/GlobalSuperstoreSalesAnalysis_17736807996650/Dashboard1)**
 
-Example:
 
-```
-(https://public.tableau.com/app/profile/suvankar.payra/viz/GlobalSuperstoreSalesAnalysis_17736807996650/Dashboard1)
-```
 
 ---
 
